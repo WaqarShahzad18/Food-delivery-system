@@ -1,0 +1,568 @@
+/* Navbar */
+/* ================= HERO IMAGE HOVER ================= */
+.hero-img {
+  transition: all 0.4s ease;
+  border-radius: 25px;
+}
+
+.hero-img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* ================= CARD HOVER ================= */
+.custom-card {
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* Card image zoom */
+.custom-card img {
+  transition: all 0.4s ease;
+}
+
+.custom-card:hover img {
+  transform: scale(1.08);
+}
+
+.navbar-brand {
+  font-family: Sofia Pro ;
+font-weight: bold;
+}
+
+/* Nav Hover */
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: red !important;
+}
+
+/* Image (Responsive Fix) */
+.custom-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 30px;
+  transition: 0.4s;
+}
+
+.custom-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Search Bar */
+.search-bar {
+  transition: 0.3s;
+  border-radius: 100px !important;
+}
+
+.search-bar:focus {
+  border: 2px solid red;
+  box-shadow: 0 0 10px rgba(255,0,0,0.5);
+}
+
+#main{
+  background-color: rgb(253, 240, 230);
+}
+/* Footer links */
+.footer-link {
+  display: block;
+  color: #bbb;
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: red;
+  padding-left: 5px;
+}
+
+#down{
+   border: 2px solid;
+  border-radius: 25px !important;
+}
+#d-buttons{
+display: flex;
+}
+#d-button1,
+#d-button2 {
+  border: 2px solid rgb(67, 58, 58);
+  border-radius: 20px;
+  padding: 25px;
+  margin-left: 40px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+#d-button1:hover,
+#d-button2:hover {
+  background-color: rgb(67, 58, 58);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.d-b-text{
+  color: #bbb;
+}
+.heading{
+    font-style: Sofia Pro;
+}
+#s-form{
+   color: #bbb;
+
+}
+
+
+
+/* ========================================
+   Quickbite — Signup Page Styles
+   style.css
+   ======================================== */
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0e0e0d;
+  color: #fff;
+}
+
+/* ---------- Page wrapper ---------- */
+.qb-page {
+  padding: 24px;
+}
+
+/* ---------- Card (two-column grid) ---------- */
+.qb-card {
+  width: 100%;
+  max-width: 960px;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #111110;
+}
+
+/* ---------- Left panel ---------- */
+.qb-left {
+  background: #111110;
+}
+
+.qb-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.qb-headline em {
+  display: block;
+  font-style: italic;
+  color: #E8533A;
+}
+
+.qb-sub {
+  font-size: 15px;
+  font-weight: 300;
+  color: #888888;
+  line-height: 1.65;
+  max-width: 320px;
+}
+
+/* Feature pill tags */
+.qb-tag {
+  display: inline-block;
+  border: 1px solid #2e2e2c;
+  border-radius: 20px;
+  padding: 7px 16px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #777777;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* ---------- Right panel ---------- */
+.qb-right {
+  background: #1a1a19;
+}
+
+.qb-form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.qb-form-sub {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* ---------- Form labels ---------- */
+.qb-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #666666;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+/* ---------- Inputs ---------- */
+.qb-input {
+  background: #111110;
+  border: 1px solid #2a2a28;
+  border-radius: 8px;
+  padding: 13px 14px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.qb-input::placeholder {
+  color: #444444;
+}
+
+.qb-input:focus {
+  border-color: #E8533A;
+  box-shadow: 0 0 0 3px rgba(232, 83, 58, 0.12);
+}
+
+/* ---------- Password field ---------- */
+.qb-pw-wrap .qb-input {
+  padding-right: 42px;
+}
+
+.qb-eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555555;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  line-height: 1;
+}
+
+.qb-eye-btn:hover {
+  color: #999999;
+}
+
+/* ---------- Submit button ---------- */
+.qb-btn {
+  background: #E8533A;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.qb-btn:hover {
+  background: #D44530;
+}
+
+.qb-btn:active {
+  transform: scale(0.99);
+}
+
+/* ---------- Sign-in link ---------- */
+.qb-signin {
+  font-size: 13px;
+  color: #555555;
+}
+
+.qb-signin a {
+  color: #E8533A;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.qb-signin a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .qb-card {
+    grid-template-columns: 1fr;
+  }
+
+  .qb-left {
+    padding: 40px 28px 32px;
+  }
+
+  .qb-headline {
+    font-size: 34px;
+  }
+
+  .qb-right {
+    padding: 32px 28px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .qb-headline {
+    font-size: 28px;
+  }
+}
+/* ========================================
+   Quickbite — Signup Page Styles
+   style.css
+   ======================================== */
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0e0e0d;
+  color: #fff;
+}
+
+/* ---------- Page wrapper ---------- */
+.qb-page {
+  padding: 24px;
+}
+
+/* ---------- Card (two-column grid) ---------- */
+.qb-card {
+  width: 100%;
+  max-width: 960px;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #111110;
+}
+
+/* ---------- Brand logo ---------- */
+.qb-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.qb-brand-quick {
+  color: #E8533A;
+}
+
+.qb-brand-bite {
+  color: #ffffff;
+}
+
+/* ---------- Left panel ---------- */
+.qb-left {
+  background: #111110;
+}
+
+.qb-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.qb-headline em {
+  display: block;
+  font-style: italic;
+  color: #E8533A;
+}
+
+.qb-sub {
+  font-size: 15px;
+  font-weight: 300;
+  color: #888888;
+  line-height: 1.65;
+  max-width: 320px;
+}
+
+/* Feature pill tags */
+.qb-tag {
+  display: inline-block;
+  border: 1px solid #2e2e2c;
+  border-radius: 20px;
+  padding: 7px 16px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #777777;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* ---------- Right panel ---------- */
+.qb-right {
+  background: #1a1a19;
+}
+
+.qb-form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.qb-form-sub {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* ---------- Form labels ---------- */
+.qb-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #666666;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+/* ---------- Inputs ---------- */
+.qb-input {
+  background: #111110;
+  border: 1px solid #2a2a28;
+  border-radius: 8px;
+  padding: 13px 14px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.qb-input::placeholder {
+  color: #444444;
+}
+
+.qb-input:focus {
+  border-color: #E8533A;
+  box-shadow: 0 0 0 3px rgba(232, 83, 58, 0.12);
+}
+
+/* ---------- Password field ---------- */
+.qb-pw-wrap .qb-input {
+  padding-right: 42px;
+}
+
+.qb-eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555555;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  line-height: 1;
+}
+
+.qb-eye-btn:hover {
+  color: #999999;
+}
+
+/* ---------- Submit button ---------- */
+.qb-btn {
+  background: #E8533A;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.qb-btn:hover {
+  background: #D44530;
+}
+
+.qb-btn:active {
+  transform: scale(0.99);
+}
+
+/* ---------- Sign-in link ---------- */
+.qb-signin {
+  font-size: 13px;
+  color: #555555;
+}
+
+.qb-signin a {
+  color: #E8533A;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.qb-signin a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .qb-card {
+    grid-template-columns: 1fr;
+  }
+
+  .qb-left {
+    padding: 40px 28px 32px;
+  }
+
+  .qb-headline {
+    font-size: 34px;
+  }
+
+  .qb-right {
+    padding: 32px 28px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .qb-headline {
+    font-size: 28px;
+  }
+}
